@@ -12,19 +12,16 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# === Model Checkpoints & Binary Weights (Transfer via Data/Model Packages) ===
-*.pt
-*.pth
+# === Model Checkpoints & Binary Weights ===
 *.onnx
 *.engine
 *.safetensors
 *.ckpt
 *.bin
-ml/weights/
+!ml/weights/*.pt
 runs/**/weights/
 
-# === Scientific Datasets & Large Imagery (Excluded from Git Tracking) ===
-scientific_data/prepared/
+# === Scientific Datasets & Large Imagery ===
 scientific_data/downloads/
 scientific_data/extracted/
 scientific_data/sample_regions/**/*.tif

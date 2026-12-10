@@ -1,0 +1,26 @@
+{
+  "tile_counts": {
+    "val": 44,
+    "test_excluded_blind": 54
+  },
+  "group_counts": {
+    "val": 3,
+    "test": 3
+  },
+  "groups_by_split": {
+    "val": [
+      "moon_crater0031",
+      "moon_crater0488",
+      "moon_crater0559"
+    ],
+    "test": [
+      "moon_crater0335",
+      "moon_crater0472",
+      "moon_fresh3"
+    ]
+  },
+  "provenance_counts": {
+    "independently_reviewed_manual": 98
+  },
+  "reserved_test_excluded": true
+}

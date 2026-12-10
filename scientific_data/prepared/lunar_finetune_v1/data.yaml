@@ -1,0 +1,8 @@
+{
+  "path": "scientific_data/prepared/lunar_finetune_v1",
+  "names": {
+    "0": "boulder"
+  },
+  "train": "train/images",
+  "val": "val/images"
+}
