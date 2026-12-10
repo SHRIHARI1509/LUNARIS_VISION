@@ -1,0 +1,59 @@
+# === Virtual Environments & Python Caches ===
+.venv/
+.venv-ml/
+.venv-geo/
+.venv-gpu/
+.venv-train/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Model Checkpoints & Binary Weights (Transfer via Data/Model Packages) ===
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+*.bin
+ml/weights/
+runs/**/weights/
+
+# === Scientific Datasets & Large Imagery (Excluded from Git Tracking) ===
+scientific_data/prepared/
+scientific_data/downloads/
+scientific_data/extracted/
+scientific_data/sample_regions/**/*.tif
+scientific_data/sample_regions/**/*.tiff
+*.tif
+*.tiff
+
+# === Packaging Outputs, Bundles & Deliverables ===
+dist/
+ml/dist/
+deliverables/
+delivery_packages/
+*.zip
+*.tar.gz
+*.sha256
+!runs/**/resolved_config.yaml
+
+# === Local Experiments, Temp Outputs & Reports Generated at Runtime ===
+runs/E0*/
+runs/experiment_*/
+tmp/
+logs/
+*.log
+
+# === Secrets & Local Environment ===
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credential*

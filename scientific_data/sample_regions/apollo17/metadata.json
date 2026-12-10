@@ -1,0 +1,132 @@
+{
+  "region_id": "apollo17_taurus_littrow_504m",
+  "body": "moon",
+  "crs_id": "IAU_2015:30100",
+  "lunar_radius_m": 1737400.0,
+  "crs_wkt": "PROJCS[\"EQUIRECTANGULAR_MOON\",GEOGCS[\"GCS_MOON\",DATUM[\"D_MOON\",SPHEROID[\"MOON_localRadius\",1737400.0,0.0]],PRIMEM[\"Reference_Meridian\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Equidistant_Cylindrical\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",180.0],PARAMETER[\"Standard_Parallel_1\",20.0],UNIT[\"Meter\",1.0]]",
+  "positive_east_longitude": true,
+  "planetocentric_latitude": true,
+  "box_dimensions_m": [
+    504.0,
+    504.0
+  ],
+  "projected_bounds_m": {
+    "xmin": -4252458.0,
+    "ymin": 612000.0,
+    "xmax": -4251954.0,
+    "ymax": 612504.0
+  },
+  "geographic_bounds_deg": {
+    "west_lon": 30.762821,
+    "south_lat": 20.182466,
+    "east_lon": 30.780508,
+    "north_lat": 20.199087,
+    "center_lon": 30.771665,
+    "center_lat": 20.190777
+  },
+  "selection_criteria": "Pre-evaluation Taurus-Littrow Valley AOI near (20.1908N, 30.7717E), snapped to exact 6.0 m LCM grid of 0.60 m orthomosaic and 2.00 m DEM/CONF/SLOPE products with 100% valid DEM and orthomosaic coverage (0% NoData).",
+  "candidates_checked": [
+    {
+      "c_dem": 6728,
+      "r_dem": 8724,
+      "dem_nodata_frac": 0.0,
+      "ortho_zero_frac": 0.0,
+      "ortho_std": 17.714,
+      "mean_conf": 231.091
+    }
+  ],
+  "rasters": {
+    "orthomosaic": {
+      "path": "scientific_data/sample_regions/apollo17/imagery/orthomosaic.tif",
+      "width": 840,
+      "height": 840,
+      "bands": 1,
+      "dtype": "uint8",
+      "pixel_size_m": [
+        0.6,
+        0.6
+      ],
+      "expected_native_gsd_m": 0.6,
+      "bounds_m": [
+        -4252458.0,
+        612000.0,
+        -4251954.0,
+        612504.0
+      ],
+      "nodata": 0.0,
+      "finite_fraction": 1.0,
+      "min_val": 1.0,
+      "max_val": 222.0,
+      "sha256": "0cb4a4ce8ad3fc9deda0bdcee0a672d711834d878737aed92e51bae711cddaf3"
+    },
+    "dem": {
+      "path": "scientific_data/sample_regions/apollo17/terrain/dem.tif",
+      "width": 252,
+      "height": 252,
+      "bands": 1,
+      "dtype": "float32",
+      "pixel_size_m": [
+        2.0,
+        2.0
+      ],
+      "expected_native_gsd_m": 2.0,
+      "bounds_m": [
+        -4252458.0,
+        612000.0,
+        -4251954.0,
+        612504.0
+      ],
+      "nodata": -3.4028226550889045e+38,
+      "finite_fraction": 1.0,
+      "min_val": -2650.5591,
+      "max_val": -2618.7607,
+      "sha256": "0bc33b8976b85d3420c2c4627854adbcd8c34f0f7ff3c90eb02fa26d969808fe"
+    },
+    "coverage": {
+      "path": "scientific_data/sample_regions/apollo17/masks/coverage.tif",
+      "width": 252,
+      "height": 252,
+      "bands": 1,
+      "dtype": "uint8",
+      "pixel_size_m": [
+        2.0,
+        2.0
+      ],
+      "expected_native_gsd_m": 2.0,
+      "bounds_m": [
+        -4252458.0,
+        612000.0,
+        -4251954.0,
+        612504.0
+      ],
+      "nodata": 0.0,
+      "finite_fraction": 1.0,
+      "min_val": 1.0,
+      "max_val": 255.0,
+      "sha256": "7759cb90e49098a0eaae18f55dcb3716f3039a4a016e5e7ffbe5a54002375fbd"
+    },
+    "slope": {
+      "path": "scientific_data/sample_regions/apollo17/terrain/slope.tif",
+      "width": 252,
+      "height": 252,
+      "bands": 3,
+      "dtype": "uint8",
+      "pixel_size_m": [
+        2.0,
+        2.0
+      ],
+      "expected_native_gsd_m": 2.0,
+      "bounds_m": [
+        -4252458.0,
+        612000.0,
+        -4251954.0,
+        612504.0
+      ],
+      "nodata": null,
+      "finite_fraction": 1.0,
+      "min_val": 0.0,
+      "max_val": 249.0,
+      "sha256": "e289d00c567c15d6b0e2aebff4be161838b303a36e74d7172d676ff2a91061ca"
+    }
+  }
+}

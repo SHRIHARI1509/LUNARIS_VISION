@@ -1,0 +1,16 @@
+# LUNARIS-VISION — Dataset Configuration: EXP-A (Manual-only, test split withheld)
+# Reserved blind test/ split is physically excluded from LUNARIS-VISION.
+dataset_id: lunar_manual_v1
+dataset_version: v1
+dataset_type: manual_only_training
+split_version: v2
+shared_evaluation_dataset: shared_evaluation_v1
+approval_required: true
+
+path: scientific_data/prepared/lunar_manual_v1
+train: train/images
+val: ../shared_evaluation_v1/val/images
+
+nc: 1
+names:
+  0: boulder

@@ -1,0 +1,42 @@
+{
+  "generated_utc": "2026-12-10T10:00:43.603208+00:00",
+  "source_repo_commit": "3587cd1b04c04cd181e54a4674b8a4fffeca0c27",
+  "reserved_test_excluded": true,
+  "excluded_splits": [
+    "test"
+  ],
+  "excluded_test_groups": [
+    "moon_crater0335",
+    "moon_crater0472",
+    "moon_fresh3"
+  ],
+  "original_shared_eval_fingerprint_sha256": "9285211dbf30e3620b5e2aa7594d8bbf77f8e48c8859381720d17e01d063b407",
+  "policy": "Held-out test/ images and labels (54 tiles across moon_crater0335, moon_crater0472, moon_fresh3) are physically excluded from LUNARIS-VISION. All model comparison, hyperparameter tuning, calibration, and selection must use validation (val: 44 tiles across 3 groups) only.",
+  "datasets": {
+    "lunar_manual_v1": {
+      "files_copied": 1199,
+      "excluded_test_tiles": 54,
+      "val_tiles_verified": 44,
+      "val_only_fingerprint_sha256": "3da0eccaed5be4a1e98cf361c6b2e90c113439501b75ba58f1251d745923fed7"
+    },
+    "lunar_mixed_v1": {
+      "files_copied": 9251,
+      "excluded_test_tiles": 54,
+      "val_tiles_verified": 44,
+      "val_only_fingerprint_sha256": "3da0eccaed5be4a1e98cf361c6b2e90c113439501b75ba58f1251d745923fed7"
+    },
+    "lunar_finetune_v1": {
+      "files_copied": 9251,
+      "excluded_test_tiles": 54,
+      "val_tiles_verified": 44,
+      "val_only_fingerprint_sha256": "3da0eccaed5be4a1e98cf361c6b2e90c113439501b75ba58f1251d745923fed7"
+    },
+    "shared_evaluation_v1": {
+      "files_copied": 93,
+      "excluded_test_tiles": 54,
+      "val_tiles_verified": 44,
+      "val_only_fingerprint_sha256": "3da0eccaed5be4a1e98cf361c6b2e90c113439501b75ba58f1251d745923fed7"
+    }
+  },
+  "isolated_val_only_fingerprint_sha256": "3da0eccaed5be4a1e98cf361c6b2e90c113439501b75ba58f1251d745923fed7"
+}

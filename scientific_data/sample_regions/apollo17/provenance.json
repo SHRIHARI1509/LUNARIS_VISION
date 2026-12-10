@@ -1,0 +1,28 @@
+{
+  "primary_rdr_page": "https://data.lroc.im-ldi.com/lroc/view_rdr/NAC_DTM_APOLLO17_2M",
+  "products": {
+    "dem": {
+      "product_id": "NAC_DTM_APOLLO17_2M",
+      "url": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/SDP/NAC_DTM/APOLLO17_2M/NAC_DTM_APOLLO17_2M.TIF",
+      "native_gsd_m": 2.0
+    },
+    "orthomosaic": {
+      "product_id": "NAC_DTM_APOLLO17_2M_MOSAIC_60CM",
+      "url": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/EXTRAS/BROWSE/NAC_DTM/APOLLO17_2M/NAC_DTM_APOLLO17_2M_MOSAIC_60CM.TIF",
+      "native_gsd_m": 0.6
+    },
+    "coverage": {
+      "product_id": "NAC_DTM_APOLLO17_2M_CONF",
+      "url": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/EXTRAS/BROWSE/NAC_DTM/APOLLO17_2M/NAC_DTM_APOLLO17_2M_CONF.TIF",
+      "native_gsd_m": 2.0
+    },
+    "slope": {
+      "product_id": "NAC_DTM_APOLLO17_2M_SLOPE",
+      "url": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/SDP/NAC_DTM/APOLLO17_2M/NAC_DTM_APOLLO17_2M_SLOPE.TIF",
+      "native_gsd_m": 2.0
+    }
+  },
+  "acquisition_method": "HTTP byte-range spatial strip fetch of uncompressed LROC GeoTIFFs (no JPEG browse substitution, no DEM upsampling)",
+  "overlaps_bouldering2024_training_sources": false,
+  "license": "NASA/ASU LROC PDS Public Domain"
+}

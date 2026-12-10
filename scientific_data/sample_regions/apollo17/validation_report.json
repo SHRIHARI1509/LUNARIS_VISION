@@ -1,0 +1,26 @@
+{
+  "valid": true,
+  "crs_verified": true,
+  "native_resolutions_preserved": true,
+  "dem_upsampled": false,
+  "alignment": {
+    "overlaps": true,
+    "origin_dx_m": 1e-06,
+    "origin_dy_m": 0.0,
+    "aligned_within_tol": true,
+    "overlap_width_m": 504.0,
+    "overlap_height_m": 504.0
+  },
+  "disjoint_from_bouldering2024": true,
+  "dem_elevation_stats_m": {
+    "min": -2650.5591,
+    "max": -2618.7607,
+    "mean": -2626.7227
+  },
+  "orthomosaic_dn_stats": {
+    "min": 1.0,
+    "max": 222.0,
+    "mean": 50.26,
+    "std": 17.71
+  }
+}
